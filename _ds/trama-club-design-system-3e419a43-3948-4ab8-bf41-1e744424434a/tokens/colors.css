@@ -1,0 +1,34 @@
+/* Trama Club — Color Tokens */
+
+:root {
+  /* ─── Palette ─────────────────────────────────── */
+  --color-cream:     rgb(254, 249, 238);   /* page background */
+  --color-green:     rgb(18, 123, 64);     /* brand primary */
+  --color-orange:    rgb(252, 118, 57);    /* CTA / accent */
+  --color-pink:      rgb(205, 29, 128);    /* secondary accent */
+  --color-blue:      rgb(53, 167, 255);    /* tertiary accent */
+  --color-blue-deep: rgb(42, 140, 255);    /* B in CLUB logo */
+  --color-black:     rgb(0, 0, 0);
+  --color-charcoal:  rgb(63, 62, 59);      /* muted text */
+  --color-white:     rgb(255, 255, 255);
+  --color-gray:      rgb(217, 217, 217);   /* borders / dividers */
+  --color-shadow:    rgba(0, 0, 0, 0.25);
+
+  /* ─── CLUB logo colors ────────────────────────── */
+  --color-club-c: rgb(205, 29, 128);   /* pink  */
+  --color-club-l: rgb(252, 118, 57);   /* orange */
+  --color-club-u: rgb(18, 123, 64);    /* green */
+  --color-club-b: rgb(42, 140, 255);   /* blue  */
+
+  /* ─── Semantic aliases ────────────────────────── */
+  --color-bg:           var(--color-cream);
+  --color-bg-dark:      var(--color-green);
+  --color-bg-accent:    var(--color-pink);
+  --color-text:         var(--color-black);
+  --color-text-muted:   var(--color-charcoal);
+  --color-text-inverse: var(--color-white);
+  --color-cta:          var(--color-orange);
+  --color-accent-1:     var(--color-pink);
+  --color-accent-2:     var(--color-blue);
+  --color-border:       var(--color-gray);
+}

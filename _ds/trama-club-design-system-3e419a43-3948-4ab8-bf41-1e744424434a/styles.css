@@ -1,0 +1,10 @@
+/* Trama Club Design System — global CSS entry point */
+/* Consumers link only this file; everything is imported transitively */
+
+@import './tokens/fonts.css';
+@import './tokens/colors.css';
+@import './tokens/typography.css';
+@import './tokens/spacing.css';
+@import './components/fig-tokens.css';
+@import './components/fig-typography.css';
+@import './components/fig-assets.css';

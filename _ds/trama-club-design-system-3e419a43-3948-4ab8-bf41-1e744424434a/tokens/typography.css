@@ -1,0 +1,33 @@
+/* Trama Club — Typography Tokens */
+
+:root {
+  /* ─── Font families ───────────────────────────── */
+  --font-display: "Clash Display", system-ui, sans-serif;
+  --font-body:    "Satoshi", system-ui, sans-serif;
+
+  /* ─── Scale ───────────────────────────────────── */
+  --text-h1:       65px;   /* Clash Display Bold — hero headings */
+  --text-h2:       48px;   /* Clash Display Bold — section titles */
+  --text-h3:       32px;   /* Clash Display Bold */
+  --text-subtitle: 28px;   /* Satoshi Black — section subtitles */
+  --text-button:   28px;   /* Satoshi Black — button labels */
+  --text-body:     23px;   /* Satoshi Regular/Medium — body copy */
+  --text-nav:      20px;   /* Satoshi Black — nav links */
+  --text-small:    16px;   /* Satoshi Regular */
+  --text-label:    12px;   /* Clash Display Bold — micro labels */
+
+  /* ─── Weights ─────────────────────────────────── */
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-bold:    700;
+  --weight-black:   900;
+
+  /* ─── Leading / Tracking ──────────────────────── */
+  --leading-tight:  1;
+  --leading-normal: 1.5;
+  --tracking-tight: -0.011em;
+
+  /* ─── Semantic aliases ────────────────────────── */
+  --type-heading:  var(--font-display);
+  --type-body:     var(--font-body);
+}
